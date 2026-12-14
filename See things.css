@@ -1,0 +1,26 @@
+body{
+    background-color:rgb(173, 214, 255);
+    color: black;
+}
+
+h1{
+    text-align:center;
+}
+
+.square {
+    width: 500px;
+    height: 350px;
+    background-color: rgb(153, 236, 246);
+    margin: auto;
+}
+button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+h2{font-size: 16px;
+    text-align:center;
+}
+p{
+    font-size: 12px;
+}
